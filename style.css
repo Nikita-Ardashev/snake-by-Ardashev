@@ -1,0 +1,30 @@
+* {
+	padding: 0;
+	margin: 0;
+	border-radius: 0;
+	border: none;
+	outline: none;
+	font-family: system-ui;
+}
+
+html {
+	height: 100%;
+	scroll-behavior: smooth;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 100%;
+}
+
+.box__canvas {
+	display: flex;
+	width: fit-content;
+	padding: 16px;
+	aspect-ratio: 1;
+	background: gray;
+	border-radius: 16px;
+}
