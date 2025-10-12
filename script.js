@@ -60,7 +60,7 @@ var ctx = canvas.getContext('2d');
 if (ctx === null)
     throw new Error('Не удалось получить контекст холста');
 // Отвечает за кол-во клеток в длину и ширину
-var DEFAULT_CELLS_ROW = 40;
+var DEFAULT_CELLS_ROW = 20;
 // Размеры холста
 var CANVAS_SIZE = 800;
 // Размеры клетки
